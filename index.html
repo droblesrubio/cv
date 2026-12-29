@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Work Chronicles of my life - David Robles Rubio CV</title>
+    <meta
+      name="description"
+      content="Perfil profesional de David Robles Rubio contado como un juego de rol de 16 bits. Se recorren siete fases sobre un mapa del mundo con la barra espaciadora o las flechas; cada una tiene un escenario, un texto que resume la etapa laboral y objetos para ver el detalle. Currículum, CV interactivo, portfolio."
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <nav
+      class="mapa"
+      aria-label="Mapa del recorrido. Flechas para mover a David, Intro para ir a la fase, espacio para la siguiente"
+    >
+      <div class="camara" id="camara">
+        <div class="mundo" id="mundo"><div id="david" aria-hidden="true"></div></div>
+      </div>
+      <div class="mandos">
+        <button type="button" id="izq" aria-label="Fase anterior">◀</button
+        ><span id="estado" aria-live="polite"></span
+        ><button type="button" id="der" aria-label="Fase siguiente">▶</button
+        ><button type="button" id="explorar">Ir</button>
+      </div>
+    </nav>
+    <header class="portada">
+      <a class="arte arranca" href="#s1" aria-label="Press space to start: empezar el recorrido">
+        <img
+          id="arte"
+          alt="Portada de videojuego de 16 bits con el retrato de David, el título David Robles, The Work Chronicles of My Life, y de fondo el castillo de Alicante, el mar, una oficina, dos robots y una hoguera"
+        />
+      </a>
+      <div class="titulo">
+        <h1><span class="oculto">David Robles Rubio, </span>Software Engineer LV. 15+</h1>
+        <span class="space" aria-hidden="true"
+          ><b class="tecla">PRESS SPACE TO START</b><b class="toca">TOCA PARA EMPEZAR</b></span
+        >
+      </div>
+      <ul class="opciones">
+        <li><a href="#sinopsis">El argumento</a></li>
+        <li><a href="#ficha">Ficha rápida</a></li>
+      </ul>
+    </header>
+    <script src="assets/js/portada.js"></script>
+    <section class="sinopsis" id="sinopsis">
+      <h2>El argumento</h2>
+      <p>
+        La historia de un informático que empezó arreglando de todo y acabó dirigiendo equipos:
+        Agile Delivery Lead y Tech Lead, especializado en convertir equipos de software en sistemas
+        de entrega predecibles, medibles y escalables.
+      </p>
+      <p>Son siete fases. En cada una lees qué pasó; si quieres más, explora sus objetos.</p>
+    </section>
+
+    <section class="fase" id="s1">
+      <div class="escenario">
+        <img
+          src="assets/img/fases/e1.png"
+          width="1920"
+          height="800"
+          alt="Campus al atardecer con un edificio de columnas, una pila de libros con un birrete y David en el camino"
+        />
+        <h2><small>Fase 1</small><span>El aprendiz</span></h2>
+      </div>
+      <div class="ventana">
+        <p class="ficha">
+          <b>2003 – 2008</b> Estudiante de Ingeniería Técnica en Informática de Gestión
+        </p>
+        <p class="frase">«Todo héroe empieza estudiando los viejos manuales.»</p>
+        <p>
+          Cinco años en la Universidad de Alicante estudiando
+          <b>Ingeniería Técnica en Informática de Gestión</b>. Aquí David aprende las bases del
+          oficio: programar con orientación a objetos, diseñar software y bases de datos, y entender
+          la máquina desde el ensamblador hasta la web.
+        </p>
+        <p>
+          Todavía no hay grandes batallas, pero sí el equipo inicial con el que afrontará todas las
+          demás.
+        </p>
+        <p class="pista-obj">¿Quieres más detalle? Explora los objetos:</p>
+        <div class="objs">
+          <button type="button" class="obj" aria-expanded="false" aria-controls="d1c">
+            <img src="assets/img/objetos/cofre.png" width="96" height="96" alt="" /><span
+              >Cofre<small>Habilidades</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d1o">
+            <img src="assets/img/objetos/ordenador.png" width="96" height="96" alt="" /><span
+              >Ordenador<small>Tecnología</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d1p">
+            <img src="assets/img/objetos/pergamino.png" width="96" height="96" alt="" /><span
+              >Pergamino<small>Logros y funciones</small></span
+            >
+          </button>
+        </div>
+        <div class="detalle" id="d1c" hidden>
+          <h3>Habilidades</h3>
+          <ul>
+            <li>Programación orientada a objetos</li>
+            <li>Desarrollo y diseño de software</li>
+            <li>Patrones de arquitectura</li>
+            <li>Diseño de bases de datos</li>
+          </ul>
+        </div>
+        <div class="detalle" id="d1o" hidden>
+          <h3>Tecnología</h3>
+          <p>PHP, JavaScript, .NET, Java, C++, ensamblador y bases de datos.</p>
+        </div>
+        <div class="detalle" id="d1p" hidden>
+          <h3>Logros y funciones</h3>
+          <ul>
+            <li>Ingeniería Técnica en Informática de Gestión, Universidad de Alicante.</li>
+          </ul>
+        </div>
+        <p class="clear" hidden>
+          ¡Fase completada! Habilidad conseguida: Fundamentos de programación
+        </p>
+      </div>
+    </section>
+    <section class="fase" id="s2">
+      <div class="escenario">
+        <img
+          src="assets/img/fases/e2.png"
+          width="1920"
+          height="800"
+          alt="Taller de noche con ordenadores, impresoras, servidores y cables, y David con un destornillador"
+          loading="lazy"
+        />
+        <h2><small>Fase 2</small><span>El hombre orquesta</span></h2>
+      </div>
+      <div class="ventana">
+        <p class="ficha">
+          <b>2009 – 2017</b> Desarrollador junior en DirectiveSoft y analista programador en Grupo
+          Ibergest
+        </p>
+        <p class="frase">«Si tenía cables, teclas o tinta, le tocaba a él.»</p>
+        <p>
+          Primer empleo: <b>desarrollador junior de Java</b> en DirectiveSoft (2009). Después, siete
+          años en Grupo Ibergest (2010 – 2017) como <b>analista programador .NET</b>, creando las
+          aplicaciones de gestión internas del grupo: módulos, informes, bases de datos e
+          integraciones.
+        </p>
+        <p>
+          Y tocaba un poco de todo, también <b>sistemas</b>: servidores, virtualización, redes,
+          copias de seguridad, impresoras y soporte a usuarios.
+        </p>
+        <p class="pista-obj">¿Quieres más detalle? Explora los objetos:</p>
+        <div class="objs">
+          <button type="button" class="obj" aria-expanded="false" aria-controls="d2c">
+            <img src="assets/img/objetos/cofre.png" width="96" height="96" alt="" /><span
+              >Cofre<small>Habilidades</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d2o">
+            <img src="assets/img/objetos/ordenador.png" width="96" height="96" alt="" /><span
+              >Ordenador<small>Tecnología</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d2p">
+            <img src="assets/img/objetos/pergamino.png" width="96" height="96" alt="" /><span
+              >Pergamino<small>Logros y funciones</small></span
+            >
+          </button>
+        </div>
+        <div class="detalle" id="d2c" hidden>
+          <h3>Habilidades</h3>
+          <ul>
+            <li>Desarrollo, sistemas y soporte a la vez</li>
+            <li>Diseño orientado a objetos y de bases de datos</li>
+            <li>Metodologías ágiles</li>
+          </ul>
+        </div>
+        <div class="detalle" id="d2o" hidden>
+          <h3>Tecnología</h3>
+          <p>
+            Java, .NET, C#, ASP.NET MVC, VB.NET, Entity Framework, SQL Server, T-SQL, JavaScript,
+            jQuery, AJAX, HTML, CSS, XML, servicios web y Visual Studio.<br />Sistemas: VMware
+            vSphere, cabinas de discos, Windows Server 2012, Active Directory, redes, copias de
+            seguridad, impresoras y PCs.
+          </p>
+        </div>
+        <div class="detalle" id="d2p" hidden>
+          <h3>Logros y funciones</h3>
+          <ul>
+            <li>
+              DirectiveSoft (2009): aplicaciones Java, funcionalidades, incidencias, pruebas y
+              documentación técnica.
+            </li>
+            <li>
+              Grupo Ibergest (2010 – 2017): módulos de gestión y reporting, bases de datos e
+              integraciones.
+            </li>
+            <li>Soporte a usuarios y mejora continua de sistemas internos.</li>
+            <li>Curso de C# Avanzado.</li>
+          </ul>
+        </div>
+        <p class="clear" hidden>¡Fase completada! Habilidad conseguida: Multiclase</p>
+      </div>
+    </section>
+    <section class="fase" id="s3">
+      <div class="escenario">
+        <img
+          src="assets/img/fases/e3.png"
+          width="1920"
+          height="800"
+          alt="Castillo bajo la luna con un escudo con candado sobre la puerta y David defendiendo el puente"
+          loading="lazy"
+        />
+        <h2><small>Fase 3</small><span>El guardián de la fortaleza</span></h2>
+      </div>
+      <div class="ventana">
+        <p class="ficha"><b>2017 – 2020</b> Specific Knowledge Analyst y CISO Support en everis</p>
+        <p class="frase">«Las murallas del banco necesitaban un defensor.»</p>
+        <p>
+          Salto a la consultoría. En everis, David analiza y desarrolla aplicaciones web
+          empresariales con .NET y Angular como <b>Specific Knowledge Analyst</b>, desde los
+          requisitos hasta la puesta en producción.
+        </p>
+        <p>
+          En 2018 pasa cinco meses dando <b>soporte a la oficina de seguridad (CISO)</b> de Banco
+          Sabadell y Solvia, con marcos NIST/ISO, SIEM y pentesting. En 2019 se certifica como Scrum
+          Master (PSM I).
+        </p>
+        <p class="pista-obj">¿Quieres más detalle? Explora los objetos:</p>
+        <div class="objs">
+          <button type="button" class="obj" aria-expanded="false" aria-controls="d3c">
+            <img src="assets/img/objetos/cofre.png" width="96" height="96" alt="" /><span
+              >Cofre<small>Habilidades</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d3o">
+            <img src="assets/img/objetos/ordenador.png" width="96" height="96" alt="" /><span
+              >Ordenador<small>Tecnología</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d3p">
+            <img src="assets/img/objetos/pergamino.png" width="96" height="96" alt="" /><span
+              >Pergamino<small>Logros y funciones</small></span
+            >
+          </button>
+        </div>
+        <div class="detalle" id="d3c" hidden>
+          <h3>Habilidades</h3>
+          <ul>
+            <li>Análisis funcional y técnico</li>
+            <li>Desarrollo full-stack y diseño de bases de datos</li>
+            <li>Seguridad corporativa</li>
+          </ul>
+        </div>
+        <div class="detalle" id="d3o" hidden>
+          <h3>Tecnología</h3>
+          <p>
+            .NET, AngularJS, Angular, SQL Server, JavaScript, HTML, CSS, Azure DevOps, CI/CD,
+            NIST/ISO, SIEM y pentesting.
+          </p>
+        </div>
+        <div class="detalle" id="d3p" hidden>
+          <h3>Logros y funciones</h3>
+          <ul>
+            <li>Sept. 2017 – mayo 2018: Specific Knowledge Analyst (.NET).</li>
+            <li>Mayo – sept. 2018: CISO Support para Banco Sabadell y Solvia.</li>
+            <li>
+              Sept. 2018 – dic. 2020: Specific Knowledge Analyst: desarrollo web, optimización SQL,
+              pruebas, despliegues y soporte a producción.
+            </li>
+            <li>PSM I, Fundamentos de Seguridad Informática y cursos de Angular y Scrum.</li>
+          </ul>
+        </div>
+        <p class="clear" hidden>¡Fase completada! Habilidad conseguida: Escudo de seguridad</p>
+      </div>
+    </section>
+    <section class="fase" id="s4">
+      <div class="escenario">
+        <img
+          src="assets/img/fases/e4.png"
+          width="1920"
+          height="800"
+          alt="Campamento en las montañas al atardecer: David sobre una roca con un estandarte y su equipo junto a la hoguera"
+          loading="lazy"
+        />
+        <h2><small>Fase 4</small><span>El capitán de la escuadra</span></h2>
+      </div>
+      <div class="ventana">
+        <p class="ficha"><b>2020 – 2023</b> Leader Developer en NTT DATA</p>
+        <p class="frase">«Ya no bastaba con avanzar solo: tocaba guiar.»</p>
+        <p>
+          everis pasa a ser NTT DATA y David asume el papel de <b>Leader Developer</b>. Sigue
+          programando, pero ahora también dirige: diseña arquitecturas, reparte tareas, revisa
+          código y forma a otros desarrolladores.
+        </p>
+        <p>
+          Lo hace en proyectos de <b>banca, seguros e inmobiliario</b>, en coordinación con los
+          clientes. Es el paso de especialista a líder técnico.
+        </p>
+        <p class="pista-obj">¿Quieres más detalle? Explora los objetos:</p>
+        <div class="objs">
+          <button type="button" class="obj" aria-expanded="false" aria-controls="d4c">
+            <img src="assets/img/objetos/cofre.png" width="96" height="96" alt="" /><span
+              >Cofre<small>Habilidades</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d4o">
+            <img src="assets/img/objetos/ordenador.png" width="96" height="96" alt="" /><span
+              >Ordenador<small>Tecnología</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d4p">
+            <img src="assets/img/objetos/pergamino.png" width="96" height="96" alt="" /><span
+              >Pergamino<small>Logros y funciones</small></span
+            >
+          </button>
+        </div>
+        <div class="detalle" id="d4c" hidden>
+          <h3>Habilidades</h3>
+          <ul>
+            <li>Liderazgo técnico y mentoría</li>
+            <li>Arquitectura y principios SOLID</li>
+            <li>Gestión de proyectos con metodologías ágiles</li>
+            <li>Gestión de backlog</li>
+          </ul>
+        </div>
+        <div class="detalle" id="d4o" hidden>
+          <h3>Tecnología</h3>
+          <p>
+            .NET, Angular, SQL Server, SSIS, Azure, Azure Functions, Azure Service Bus, Azure
+            DevOps, Elasticsearch, SignalR, APIs REST, Solidity, Blockchain, Confluence, Bitbucket y
+            Jira.
+          </p>
+        </div>
+        <div class="detalle" id="d4p" hidden>
+          <h3>Logros y funciones</h3>
+          <ul>
+            <li>Liderazgo técnico en proyectos de banca, seguros e inmobiliario.</li>
+            <li>Reparto de tareas, diseño de soluciones y revisión de código.</li>
+            <li>Integraciones, rendimiento y despliegues en la nube.</li>
+            <li>Cursos de Angular 17 y Azure.</li>
+          </ul>
+        </div>
+        <p class="clear" hidden>¡Fase completada! Habilidad conseguida: Liderazgo técnico</p>
+      </div>
+    </section>
+    <section class="fase" id="s5">
+      <div class="escenario">
+        <img
+          src="assets/img/fases/e5.png"
+          width="1920"
+          height="800"
+          alt="Sala de mando con un tablero de tareas, un gráfico y David con su equipo alrededor de un mapa"
+          loading="lazy"
+        />
+        <h2><small>Fase 5</small><span>El estratega</span></h2>
+      </div>
+      <div class="ventana">
+        <p class="ficha">
+          <b>2023 – 2026</b> Team Lead y Scrum Master en Tich Consulting; Agile Lead y Delivery
+          Manager en Adian
+        </p>
+        <p class="frase">«La batalla se ganaba ordenando el tablero.»</p>
+        <p>
+          La gestión pasa a primer plano. En Tich Consulting (Grupo ASISA) es
+          <b>Team Lead y Scrum Master</b> en una plataforma internacional de gestión sanitaria.
+        </p>
+        <p>
+          En Adian / Agroterra, como <b>Agile Lead y Delivery Manager</b>, implanta el marco ágil de
+          la compañía con Scrum y Kanban, coordina negocio, dirección y equipos técnicos, y mide la
+          entrega con KPI y métricas DORA. Además, crea una plataforma interna de métricas de
+          ingeniería.
+        </p>
+        <p class="pista-obj">¿Quieres más detalle? Explora los objetos:</p>
+        <div class="objs">
+          <button type="button" class="obj" aria-expanded="false" aria-controls="d5c">
+            <img src="assets/img/objetos/cofre.png" width="96" height="96" alt="" /><span
+              >Cofre<small>Habilidades</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d5o">
+            <img src="assets/img/objetos/ordenador.png" width="96" height="96" alt="" /><span
+              >Ordenador<small>Tecnología</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d5p">
+            <img src="assets/img/objetos/pergamino.png" width="96" height="96" alt="" /><span
+              >Pergamino<small>Logros y funciones</small></span
+            >
+          </button>
+        </div>
+        <div class="detalle" id="d5c" hidden>
+          <h3>Habilidades</h3>
+          <ul>
+            <li>Scrum y Kanban</li>
+            <li>Gestión de entregas, capacidad y riesgos</li>
+            <li>KPI y métricas de ingeniería</li>
+          </ul>
+        </div>
+        <div class="detalle" id="d5o" hidden>
+          <h3>Tecnología</h3>
+          <p>
+            .NET, Node.js, Azure, Azure DevOps, PHP, Vue.js, MySQL, Git, Jira y GitHub Projects.
+          </p>
+        </div>
+        <div class="detalle" id="d5p" hidden>
+          <h3>Logros y funciones</h3>
+          <ul>
+            <li>
+              Tich Consulting, Grupo ASISA (dic. 2023 – jun. 2024): ceremonias, sprints y
+              coordinación con clientes.
+            </li>
+            <li>
+              Adian / Agroterra (sept. 2024 – ago. 2026): framework Agile y gestión del delivery de
+              3 productos y squads de hasta 20 personas.
+            </li>
+            <li>
+              Desarrollo de una plataforma de Software Engineering Intelligence para la
+              monitorización de equipos.
+            </li>
+            <li>Métricas DORA y de flujo.</li>
+            <li>Arquitectura, liderazgo del equipo y mentoría.</li>
+          </ul>
+        </div>
+        <p class="clear" hidden>¡Fase completada! Habilidad conseguida: Visión estratégica</p>
+      </div>
+    </section>
+    <section class="fase" id="s6">
+      <div class="escenario">
+        <img
+          src="assets/img/fases/e6.png"
+          width="1920"
+          height="800"
+          alt="Laboratorio con una forja, un gran robot sobre una plataforma y David junto al yunque"
+          loading="lazy"
+        />
+        <h2><small>Fase 6</small><span>La forja de los agentes</span></h2>
+      </div>
+      <div class="ventana">
+        <p class="ficha"><b>2026 – hoy</b> Emprendedor tecnológico: IA y automatización</p>
+        <p class="frase">«Ahora construye sus propios aliados.»</p>
+        <p>
+          Desde septiembre de 2026, David trabaja por cuenta propia como
+          <b>emprendedor tecnológico especializado en IA</b>. Crea agentes de voz y chat para
+          atención al cliente, reservas y pedidos, sistemas RAG conectados a los datos de cada
+          negocio y automatizaciones a medida.
+        </p>
+        <p>
+          Une más de 15 años de software y liderazgo de equipos con una nueva forma de construir:
+          <b>dirigir agentes de IA</b>.
+        </p>
+        <p class="pista-obj">¿Quieres más detalle? Explora los objetos:</p>
+        <div class="objs">
+          <button type="button" class="obj" aria-expanded="false" aria-controls="d6c">
+            <img src="assets/img/objetos/cofre.png" width="96" height="96" alt="" /><span
+              >Cofre<small>Habilidades</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d6o">
+            <img src="assets/img/objetos/ordenador.png" width="96" height="96" alt="" /><span
+              >Ordenador<small>Tecnología</small></span
+            ></button
+          ><button type="button" class="obj" aria-expanded="false" aria-controls="d6p">
+            <img src="assets/img/objetos/pergamino.png" width="96" height="96" alt="" /><span
+              >Pergamino<small>Logros y funciones</small></span
+            >
+          </button>
+        </div>
+        <div class="detalle" id="d6c" hidden>
+          <h3>Habilidades</h3>
+          <ul>
+            <li>Agentes de IA</li>
+            <li>Automatización de procesos</li>
+            <li>Consultoría y transformación digital</li>
+          </ul>
+        </div>
+        <div class="detalle" id="d6o" hidden>
+          <h3>Tecnología</h3>
+          <p>Claude Code, LLMs, subagentes, skills, SDD y SaaS.</p>
+        </div>
+        <div class="detalle" id="d6p" hidden>
+          <h3>Logros y funciones</h3>
+          <ul>
+            <li>Agentes de voz y chat para atención, ventas, reservas, pedidos y soporte.</li>
+            <li>Agentes y sistemas RAG conectados a los datos de cada negocio.</li>
+            <li>Plataformas SaaS y software a medida.</li>
+            <li>Experto en IA aplicada al Marketing y los Negocios Digitales, MKT Hackers.</li>
+          </ul>
+        </div>
+        <p class="clear" hidden>¡Fase completada! Habilidad conseguida: Invocar agentes</p>
+      </div>
+    </section>
+    <section class="fase" id="s7">
+      <div class="escenario">
+        <img
+          src="assets/img/fases/e7.png"
+          width="1920"
+          height="800"
+          alt="Camino que se pierde en la niebla: David, de espaldas y con un farol, mira un interrogante brillante"
+          loading="lazy"
+        />
+        <h2><small>Fase 7</small><span>???</span></h2>
+      </div>
+      <div class="ventana">
+        <p class="ficha"><b>Por descubrir</b> Territorio sin explorar</p>
+        <p class="frase">«El siguiente nivel aún no está escrito.»</p>
+        <p>
+          El mapa termina aquí, pero el camino sigue. David busca su próxima aventura como
+          <b>Agile Delivery Lead, Delivery Manager, Tech Lead o Engineering Manager</b>.
+        </p>
+        <p>
+          Un equipo al que ayudar a entregar valor de forma continua y predecible. ¿Será el tuyo?
+        </p>
+        <p class="accion"><a class="btn play" href="#contacto">Unirse a la aventura</a></p>
+      </div>
+    </section>
+    <section class="creditos" id="ficha">
+      <h2>Ficha rápida</h2>
+      <dl>
+        <div>
+          <dt>Protagonista</dt>
+          <dd>David Robles Rubio, Alicante. Más de 15 años en IT y más de 5 liderando equipos.</dd>
+        </div>
+        <div>
+          <dt>Papeles</dt>
+          <dd>Scrum Master, Project Lead, Product Owner, Tech Lead y Delivery Manager.</dd>
+        </div>
+        <div>
+          <dt>Liderazgo</dt>
+          <dd>
+            Gestión de equipos, coaching técnico, stakeholders, facilitación Agile y mentorización.
+          </dd>
+        </div>
+        <div>
+          <dt>Formación</dt>
+          <dd>
+            Ingeniería Técnica en Informática de Gestión, Universidad de Alicante (2003 – 2008).
+          </dd>
+        </div>
+        <div>
+          <dt>Certificaciones</dt>
+          <dd>
+            PSM I, Scrum.org (2019).<br />Experto en IA aplicada al Marketing y los Negocios
+            Digitales, MKT Hackers (2026).
+          </dd>
+        </div>
+        <div>
+          <dt>Formación complementaria</dt>
+          <dd>
+            Preparación PMP (PMBOK 7), DDD, CQRS y microservicios, Angular 17, SOLID y Clean
+            Architecture, Be a Lead (NTT DATA), Fundamentos de Seguridad Informática (Udemy, 2018).
+          </dd>
+        </div>
+        <div>
+          <dt>Idiomas</dt>
+          <dd>Español y catalán nativos. Inglés B1 (EOI de Alicante, 2026), cursando B2.</dd>
+        </div>
+      </dl>
+    </section>
+    <footer class="fin" id="contacto">
+      <h2>CONTINUARÁ…</h2>
+      <p>La próxima fase puede jugarse en tu equipo.</p>
+      <p class="datos">
+        <button type="button" class="btn play" id="contactar">Contactar</button
+        ><span id="correo" aria-live="polite"></span>
+      </p>
+      <p><a class="btn" href="#" id="rebobinar">Volver a la portada</a></p>
+    </footer>
+    <script src="assets/js/juego.js"></script>
+  </body>
+</html>
